@@ -197,7 +197,7 @@ function resetDatasetControls() {
   $('#areaFilter').innerHTML = '<option value="all">Todas</option>';
   $('#monthFilter').innerHTML = '<option value="all">Toda la agenda</option>';
 
-  state.semesterKey = currentSemester();
+  state.semesterKey = 'all';
 
   fillFilters();
   fillSemesters();
