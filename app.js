@@ -265,9 +265,11 @@ $('#todayButton').addEventListener('click', () => {
     return;
   }
 
-  // Seleccionar automáticamente el semestre correcto
+// Cambiar de semestre solo si es necesario
+if (state.semesterKey !== 'all') {
   state.semesterKey = semesterFor(target.date);
   $('#monthFilter').value = state.semesterKey;
+}
 
   // Quitar filtros que puedan ocultar la actividad
   $('#searchInput').value = '';
