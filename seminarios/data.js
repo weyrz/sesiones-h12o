@@ -22,8 +22,3 @@ const seminarios = [
 ];
 
 
-
-
-];
-
-
