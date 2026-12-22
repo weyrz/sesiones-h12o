@@ -17,4 +17,13 @@ const seminarios = [
 { date:'2027-02-04', title:'¿De qué dependen las fluctuaciones de la PAFI? - Parte 2', area:'Respiratorio', owner:'Alejandro Moneo', format:'Programada' } ,
 
 { date:'2027-01-14', title:'Casos clínicos con test viscoelásticos', area:'UCI General', owner:'Jesús Barea', format:'Programada'} ,
+
+{ date:'2027-04-01', title:'Nuevos antibióticos y cómo integrar su uso en pacientes críticos', area:'UCI General', owner:'Silvia Chacón', format:'Programada'} ,
 ];
+
+
+
+
+];
+
+
