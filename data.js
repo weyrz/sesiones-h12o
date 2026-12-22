@@ -47,14 +47,11 @@ const sessions = [
   { date:'2026-12-18', title:'DESCANSO NAVIDAD', area:'', owner:'', reviewer:'', format:'No hay sesión' },
 { date:'2027-01-12', title:'Actualización uso terapia citrato', area:'Renal', owner:'Gonzalo Leoz', reviewer:'', format:'Programada'  },
  { date:'2027-01-13', title:'Proyecto FIS Codificación en trauma con LLM', area:'Investigación', owner:'Jesús Barea', reviewer:'', format:'Programada' },
+  { date:'2027-01-26', title:'Miembro catastrófico y amputación traumática', area:'Trauma', owner:'Johanna Pedrero', reviewer:'Adrián Marcos', format:'Programada' },
   
-  
-  
-  
-  
-  
-  { date:'2026-12-10', title:'Protocolo depuración hepática??', area:'Hepático', owner:'Zaira Molina', reviewer:'', format:'Programada', hidden:true  },
+{ date:'2026-12-10', title:'Protocolo depuración hepática??', area:'Hepático', owner:'Zaira Molina', reviewer:'', format:'Programada', hidden:true  },
   { date:'2026-12-11', title:'Otra sesion', area:'Servicio', owner:'Adrian Marcos', reviewer:'', format:'Programada', hidden:true  },
   { date:'2026-12-15', title:'Rotación externa Toronto y simposio Pleural Pressure (PLUG)', area:'Servicio', owner:'María J Lapastora', reviewer:'Isaías Martín', format:'Programada', hidden:true  },
+
 
   ];
